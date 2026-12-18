@@ -1,0 +1,16 @@
+C:\CollegeConsole\bin\Debug\net11.0\CollegeConsole.exe
+C:\CollegeConsole\bin\Debug\net11.0\CollegeConsole.deps.json
+C:\CollegeConsole\bin\Debug\net11.0\CollegeConsole.runtimeconfig.json
+C:\CollegeConsole\bin\Debug\net11.0\CollegeConsole.runtimeconfig.dev.json
+C:\CollegeConsole\bin\Debug\net11.0\CollegeConsole.dll
+C:\CollegeConsole\bin\Debug\net11.0\CollegeConsole.pdb
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.AssemblyInfoInputs.cache
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.AssemblyInfo.cs
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.csproj.CoreCompileInputs.cache
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.dll
+C:\CollegeConsole\obj\Debug\net11.0\refint\CollegeConsole.dll
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.pdb
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.genruntimeconfig.cache
+C:\CollegeConsole\obj\Debug\net11.0\ref\CollegeConsole.dll
+C:\CollegeConsole\obj\Debug\net11.0\CollegeC.5955C6F1.Up2Date
