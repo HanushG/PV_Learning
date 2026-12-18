@@ -14,3 +14,4 @@ C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.pdb
 C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.genruntimeconfig.cache
 C:\CollegeConsole\obj\Debug\net11.0\ref\CollegeConsole.dll
 C:\CollegeConsole\obj\Debug\net11.0\CollegeC.5955C6F1.Up2Date
+C:\CollegeConsole\obj\Debug\net11.0\CollegeConsole.sourcelink.json
