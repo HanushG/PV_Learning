@@ -22,7 +22,7 @@ for(int i = 1; i <= 3; i++)
 }
  
 //while
-var battery=-10;
+var battery=10;
 while (battery < 0)
 {
     Console.WriteLine($"Your battery percentage is {battery}");
