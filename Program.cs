@@ -10,3 +10,13 @@ else{
 
 string status = (attendence >=75)? "Pass": "Detained";
 Console.WriteLine("You are " + status);
+
+//String Interpolation
+var name ="Hanush";
+Console.WriteLine($"Hello {name}");
+
+//Loops- For
+for(int i = 1; i <= 3; i++)
+{
+    Console.WriteLine($"Attempt {i}");
+}
